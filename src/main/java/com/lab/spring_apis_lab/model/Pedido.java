@@ -1,4 +1,4 @@
-```java
+
 package com.lab.spring_apis_lab.model;
 
 public class Pedido {
@@ -70,4 +70,4 @@ public class Pedido {
         this.estado = estado;
     }
 }
-```
+

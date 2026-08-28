@@ -1,4 +1,4 @@
-```java
+
 package com.lab.spring_apis_lab.controller;
 
 import com.lab.spring_apis_lab.model.Pedido;
@@ -180,4 +180,4 @@ public class PedidoController {
         return ResponseEntity.notFound().build();
     }
 }
-```
+
